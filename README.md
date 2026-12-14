@@ -40,7 +40,7 @@ The production build generates dedicated static HTML files for GitHub Pages (ret
 - `/chicken-buddy/terms-and-conditions.html` — Official approved Terms and Conditions (effective 14 December 2026; accessible with or without JavaScript)
 - `/chicken-buddy/support.html` — Chicken Buddy Game Support
 - `/games/artsozo/`, `/games/candy-blush/`, `/games/block-crush-challenge/`, `/games/moksha-patam/`, `/games/snake-game/`, `/games/zoopcraft/`, `/games/deer-and-tiger/`, `/games/sky-and-terrain/`, `/games/iron-wake/` — Individual catalogue detail pages
-- `/robots.txt`, `/sitemap.xml`, `/site.webmanifest`, `/favicon.svg`, `/favicon-32x32.png`, `/apple-touch-icon.png`, `/404.html`, and `/.nojekyll`
+- `/robots.txt`, `/sitemap.xml`, `/site.webmanifest`, `/favicon.ico`, `/favicon.svg`, `/favicon-16x16.png`, `/favicon-32x32.png`, `/apple-touch-icon.png`, `/android-chrome-192x192.png`, `/android-chrome-512x512.png`, `/assets/brand/horizon-logo.png`, `/assets/brand/horizon-mark.png`, `/404.html`, and `/.nojekyll`
 
 ## Public Deployment Instructions (GitHub Pages)
 

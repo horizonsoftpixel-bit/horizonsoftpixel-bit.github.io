@@ -1,5 +1,6 @@
 import { STUDIO_EMAIL } from '../data/studio';
 import { navigateTo } from '../lib/router';
+import { StudioLogo } from './StudioLogo';
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -16,12 +17,7 @@ export function Footer() {
             }}
             className="inline-flex items-center gap-2.5 text-base font-semibold text-white mb-3"
           >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <rect x="2" y="2" width="9" height="9" fill="#E5A93B" />
-              <rect x="13" y="2" width="9" height="9" fill="#52525B" />
-              <rect x="2" y="13" width="9" height="9" fill="#3F3F46" />
-              <rect x="13" y="13" width="9" height="9" fill="#F4F4F5" />
-            </svg>
+            <StudioLogo size="footer" />
             <span>Horizon Soft Pixel</span>
           </a>
           <p className="text-sm text-zinc-400 leading-relaxed mb-4">

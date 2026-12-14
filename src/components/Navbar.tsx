@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { navigateTo } from '../lib/router';
+import { StudioLogo } from './StudioLogo';
 
 interface NavbarProps {
   currentRoute: string;
@@ -34,7 +35,7 @@ export function Navbar({ currentRoute }: NavbarProps) {
   return (
     <header className="sticky top-0 z-50 bg-[#121316] border-b border-zinc-800">
       <div className="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-8">
-        {/* Left: Horizon Soft Pixel Logo */}
+        {/* Left: Official Horizon Soft Pixel Logo */}
         <a
           href="/"
           onClick={(e) => {
@@ -43,12 +44,7 @@ export function Navbar({ currentRoute }: NavbarProps) {
           }}
           className="flex items-center gap-2.5 text-base font-semibold tracking-tight text-white whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#e5a93b]"
         >
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <rect x="2" y="2" width="9" height="9" fill="#E5A93B" />
-            <rect x="13" y="2" width="9" height="9" fill="#52525B" />
-            <rect x="2" y="13" width="9" height="9" fill="#3F3F46" />
-            <rect x="13" y="13" width="9" height="9" fill="#F4F4F5" />
-          </svg>
+          <StudioLogo size="header" />
           <span>Horizon Soft Pixel</span>
         </a>
 
@@ -90,7 +86,13 @@ export function Navbar({ currentRoute }: NavbarProps) {
       {/* Mobile Navigation Drawer */}
       {mobileOpen && (
         <div className="md:hidden border-t border-zinc-800 bg-[#16181d]">
-          <nav className="max-w-6xl mx-auto px-5 py-3 flex flex-col" aria-label="Mobile navigation">
+          <div className="max-w-6xl mx-auto px-5 pt-3.5 pb-2.5 border-b border-zinc-800/70 flex items-center gap-2.5">
+            <StudioLogo size="mobile" />
+            <span className="text-xs font-semibold tracking-wide text-zinc-200">
+              Horizon Soft Pixel
+            </span>
+          </div>
+          <nav className="max-w-6xl mx-auto px-5 py-2 flex flex-col" aria-label="Mobile navigation">
             {NAV_ITEMS.map((item) => (
               <a
                 key={item.label}

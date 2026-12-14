@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { StudioLogo } from './StudioLogo';
 
 interface ResilientImageProps {
   src: string;
@@ -28,12 +29,7 @@ export function ResilientImage({
         role="img"
         aria-label={alt}
       >
-        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" className="mb-3 opacity-80" aria-hidden="true">
-          <rect x="2" y="2" width="9" height="9" fill="#E5A93B" />
-          <rect x="13" y="2" width="9" height="9" fill="#52525B" />
-          <rect x="2" y="13" width="9" height="9" fill="#3F3F46" />
-          <rect x="13" y="13" width="9" height="9" fill="#A1A1AA" />
-        </svg>
+        <StudioLogo size="fallback" className="mb-3" />
         <span className="text-xs font-medium text-zinc-400">{fallbackTitle}</span>
       </div>
     );

@@ -34,7 +34,9 @@ export function resolveRoute(pathname: string): AppRoute {
   }
 
   if (normalized.startsWith('/games/')) {
-    const slug = normalized.slice('/games/'.length);
+    const slug = normalized
+      .slice('/games/'.length)
+      .replace(/\/index\.html$/, '');
     const match = CATALOGUE_ENTRIES.find((item) => item.slug === slug);
     if (match) {
       if (match.slug === 'chicken-buddy') {

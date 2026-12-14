@@ -124,7 +124,7 @@ export const CATALOGUE_ENTRIES: CatalogueEntry[] = [
       'Curated colour palettes, brush presets, and clean undo history',
       'Distraction-free interface suited for tablets, phones, and browsers',
     ],
-    detailRoute: '/games/artsozo',
+    detailRoute: '/games/artsozo/',
   },
   {
     slug: 'candy-blush',
@@ -143,7 +143,7 @@ export const CATALOGUE_ENTRIES: CatalogueEntry[] = [
       'Chain-reaction combos and focused stage objectives',
       'Responsive touch and pointer controls for quick sessions',
     ],
-    detailRoute: '/games/candy-blush',
+    detailRoute: '/games/candy-blush/',
   },
   {
     slug: 'block-crush-challenge',
@@ -162,7 +162,7 @@ export const CATALOGUE_ENTRIES: CatalogueEntry[] = [
       'No timers or clutter—designed for thoughtful spatial planning',
       'Smooth drag-and-drop and click placement across devices',
     ],
-    detailRoute: '/games/block-crush-challenge',
+    detailRoute: '/games/block-crush-challenge/',
   },
   {
     slug: 'moksha-patam',
@@ -181,7 +181,7 @@ export const CATALOGUE_ENTRIES: CatalogueEntry[] = [
       'Local pass-and-play and solo play against computer opponents',
       'Clear turn flow suited for all ages',
     ],
-    detailRoute: '/games/moksha-patam',
+    detailRoute: '/games/moksha-patam/',
   },
   {
     slug: 'snake-game',
@@ -200,7 +200,7 @@ export const CATALOGUE_ENTRIES: CatalogueEntry[] = [
       'Classic arcade rules paired with optional obstacle layouts',
       'Lightweight performance across mobile and desktop browsers',
     ],
-    detailRoute: '/games/snake-game',
+    detailRoute: '/games/snake-game/',
   },
   {
     slug: 'zoopcraft',
@@ -219,7 +219,7 @@ export const CATALOGUE_ENTRIES: CatalogueEntry[] = [
       'Accessible building controls tuned for casual sandbox play',
       'Vibrant stylized landscapes built for creative experimentation',
     ],
-    detailRoute: '/games/zoopcraft',
+    detailRoute: '/games/zoopcraft/',
   },
   {
     slug: 'deer-and-tiger',
@@ -238,7 +238,7 @@ export const CATALOGUE_ENTRIES: CatalogueEntry[] = [
       'Play solo against AI opponents or pass-and-play with a friend',
       'Carved wood and brass aesthetic with crisp move indicators',
     ],
-    detailRoute: '/games/deer-and-tiger',
+    detailRoute: '/games/deer-and-tiger/',
   },
   {
     slug: 'sky-and-terrain',
@@ -257,7 +257,7 @@ export const CATALOGUE_ENTRIES: CatalogueEntry[] = [
       'Checkpoint courses spanning canyon trails and open airspace',
       'Accessible arcade handling for mobile and desktop play',
     ],
-    detailRoute: '/games/sky-and-terrain',
+    detailRoute: '/games/sky-and-terrain/',
   },
   {
     slug: 'iron-wake',
@@ -276,7 +276,7 @@ export const CATALOGUE_ENTRIES: CatalogueEntry[] = [
       'Weapon upgrade progression and tactical sea maneuvering',
       'Designed for Android touchscreens and desktop browser play',
     ],
-    detailRoute: '/games/iron-wake',
+    detailRoute: '/games/iron-wake/',
   },
 ];
 

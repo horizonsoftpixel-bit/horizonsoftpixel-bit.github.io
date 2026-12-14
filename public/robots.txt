@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://horizonsoftpixel-bit.github.io/sitemap.xml

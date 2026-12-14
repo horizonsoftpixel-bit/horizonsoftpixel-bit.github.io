@@ -349,50 +349,50 @@ export function LegalDocumentPage({ kind }: LegalDocumentPageProps) {
                 Terms and Conditions
               </h1>
               <p className="text-sm text-zinc-400">
-                Governing access to Chicken Buddy and official Horizon Soft Pixel documentation pages.
+                Official Terms and Conditions page for Chicken Buddy by Horizon Soft Pixel.
               </p>
             </header>
 
-            <div className="p-4 border border-[#e5a93b]/40 bg-[#181a1f] rounded-sm text-sm text-zinc-200">
-              <strong className="text-[#e5a93b]">Pending Approval:</strong> Approved Terms and Conditions for Chicken Buddy are currently pending final owner approval and will be published here prior to public release. For inquiries, please contact{' '}
-              <a href={`mailto:${STUDIO_EMAIL}`} className="text-[#e5a93b] underline underline-offset-4">
-                {STUDIO_EMAIL}
-              </a>.
+            <div className="p-6 border border-[#e5a93b]/40 bg-[#181a1f] rounded-sm space-y-4">
+              <div className="text-xs font-semibold uppercase tracking-wider text-[#e5a93b]">
+                Status: Pending Owner Approval
+              </div>
+              <p className="text-sm sm:text-base text-zinc-200">
+                The official Terms and Conditions for Chicken Buddy are currently undergoing final review and will be published on this page prior to public game release.
+              </p>
+              <p className="text-sm text-zinc-300">
+                In the meantime, you can review the published{' '}
+                <a
+                  href="/chicken-buddy/privacy-policy.html"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    navigateTo('/chicken-buddy/privacy-policy.html');
+                  }}
+                  className="text-[#e5a93b] underline underline-offset-4 hover:text-[#f0b94d]"
+                >
+                  Privacy Policy
+                </a>{' '}
+                or visit{' '}
+                <a
+                  href="/chicken-buddy/support.html"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    navigateTo('/chicken-buddy/support.html');
+                  }}
+                  className="text-[#e5a93b] underline underline-offset-4 hover:text-[#f0b94d]"
+                >
+                  Game Support
+                </a>
+                .
+              </p>
             </div>
 
             <section className="space-y-2.5">
               <h2 className="text-lg font-semibold text-white">
-                1. Permitted Use
+                Contact Information
               </h2>
               <p className="text-sm sm:text-base text-zinc-300">
-                Chicken Buddy, including its artwork, level designs, characters, audio, and software code, is the intellectual property of Horizon Soft Pixel. Players are granted a personal, non-exclusive, non-transferable license to play on supported Android and browser platforms.
-              </p>
-            </section>
-
-            <section className="space-y-2.5">
-              <h2 className="text-lg font-semibold text-white">
-                2. Intellectual Property
-              </h2>
-              <p className="text-sm sm:text-base text-zinc-300">
-                All trademarks, visual assets, and brand marks associated with Horizon Soft Pixel and Chicken Buddy remain the property of Horizon Soft Pixel and may not be redistributed or modified without prior written consent.
-              </p>
-            </section>
-
-            <section className="space-y-2.5">
-              <h2 className="text-lg font-semibold text-white">
-                3. Availability
-              </h2>
-              <p className="text-sm sm:text-base text-zinc-300">
-                Chicken Buddy is currently listed as Coming Soon. Features, level details, and platform notes may be updated ahead of launch.
-              </p>
-            </section>
-
-            <section className="space-y-2.5">
-              <h2 className="text-lg font-semibold text-white">
-                4. Contact
-              </h2>
-              <p className="text-sm sm:text-base text-zinc-300">
-                For questions regarding these terms, contact{' '}
+                For legal or general inquiries regarding Chicken Buddy, please contact Horizon Soft Pixel at{' '}
                 <a href={`mailto:${STUDIO_EMAIL}`} className="text-[#e5a93b] underline underline-offset-4">
                   {STUDIO_EMAIL}
                 </a>.

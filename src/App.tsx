@@ -99,7 +99,7 @@ export default function App() {
         'chicken-buddy-terms': {
           title: 'Terms and Conditions — Chicken Buddy | Horizon Soft Pixel',
           description:
-            'Official Terms and Conditions status page for Chicken Buddy by Horizon Soft Pixel.',
+            'Official Terms and Conditions for Chicken Buddy (com.horizonsoftpixel.chickenbuddy) by Horizon Soft Pixel.',
           canonical: `${SITE_ORIGIN}/chicken-buddy/terms-and-conditions.html`,
           image: DEFAULT_OG_IMAGE,
         },

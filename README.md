@@ -37,7 +37,7 @@ The production build generates dedicated static HTML files for GitHub Pages (ret
 - `/` — Studio homepage and full 10-title catalogue
 - `/chicken-buddy/` — Chicken Buddy overview (Coming Soon)
 - `/chicken-buddy/privacy-policy.html` — Official approved Privacy Policy (accessible with or without JavaScript)
-- `/chicken-buddy/terms-and-conditions.html` — Terms and Conditions status page (Pending Owner Approval)
+- `/chicken-buddy/terms-and-conditions.html` — Official approved Terms and Conditions (effective 14 December 2026; accessible with or without JavaScript)
 - `/chicken-buddy/support.html` — Chicken Buddy Game Support
 - `/games/artsozo/`, `/games/candy-blush/`, `/games/block-crush-challenge/`, `/games/moksha-patam/`, `/games/snake-game/`, `/games/zoopcraft/`, `/games/deer-and-tiger/`, `/games/sky-and-terrain/`, `/games/iron-wake/` — Individual catalogue detail pages
 - `/robots.txt`, `/sitemap.xml`, `/site.webmanifest`, `/favicon.svg`, `/favicon-32x32.png`, `/apple-touch-icon.png`, `/404.html`, and `/.nojekyll`
